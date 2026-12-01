@@ -1,0 +1,11 @@
+
+name = input("Enter student name: ")
+roll_no = input("Enter roll number: ")
+cgpa = float(input("Enter CGPA: "))
+branch = input("Enter branch: ")
+print("\n--- Student Details ---")
+print("Name      :", name)
+print("Roll No   :", roll_no)
+print("CGPA      : {:.2f}".format(cgpa))
+print("Branch    :", branch)
+print(br)

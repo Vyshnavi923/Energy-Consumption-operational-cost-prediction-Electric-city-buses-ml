@@ -1,0 +1,22 @@
+Movie Ratings Dataset,,,
+userId,movieId,rating,title
+1,101,4.5,Inception
+2,101,5,Inception
+3,102,3,Avatar
+4,103,4,Titanic
+5,102,4,Avatar
+6,104,2.5,The Matrix
+7,105,3.5,The Godfather
+8,106,4.5,Interstellar
+9,104,4,The Matrix
+10,105,5,The Godfather
+11,106,4,Interstellar
+12,107,3.5,Avengers: Endgame
+13,107,4.5,Avengers: Endgame
+14,108,2,Jurassic Park
+15,108,3,Jurassic Park
+16,109,4.5,The Dark Knight
+17,109,5,The Dark Knight
+18,110,3.5,Frozen
+19,111,4,Shrek
+20,111,4.5,Shrek
