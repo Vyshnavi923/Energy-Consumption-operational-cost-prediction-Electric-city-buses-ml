@@ -44,7 +44,7 @@ Install dependencies:
 pip install -r requirements.txt
 
 ## Project Status
-Under Development.
+Completed
 
 ## Team Members
 Ruthala Harika
